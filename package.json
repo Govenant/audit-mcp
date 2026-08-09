@@ -1,0 +1,55 @@
+{
+  "name": "@govenant/audit-mcp",
+  "version": "0.1.0",
+  "mcpName": "io.github.govenant/audit-mcp",
+  "description": "Run the GOVENANT trust audit against your own AI agents, from inside any agent stack. Read-only, local, free forever.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "bin": {
+    "govenant-audit": "src/index.js"
+  },
+  "files": [
+    "src",
+    "schema",
+    "README.md",
+    "QUICKSTART.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node src/index.js",
+    "demo": "node src/index.js --demo",
+    "selftest": "node scripts/selftest.mjs",
+    "prepublishOnly": "node scripts/selftest.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "govenant",
+    "mcp",
+    "mcp-server",
+    "ai-agents",
+    "audit",
+    "governance",
+    "model-context-protocol"
+  ],
+  "homepage": "https://govenantstandard.org",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Govenant/audit-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Govenant/audit-mcp/issues"
+  },
+  "author": "Scott Fielder (https://sfielder.com)",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "sql.js": "^1.14.1"
+  },
+  "optionalDependencies": {
+    "pg": "^8.23.0"
+  }
+}
