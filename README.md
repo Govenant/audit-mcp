@@ -44,6 +44,18 @@ The queries, the server, local reports — free, open source, zero network calls
 environment. The optional paid layer is *attestation*: the witnessed, signed, hosted record of
 your results. We never charge for the questions — only for the witnessed answers.
 
+## Q1 revenue handoff — counsel review draft
+
+Q1 revenue attestation-commercial-wording: Paid attestation is a receipt of self-assessment, not an audit opinion or certification.
+
+Q1 revenue attestation-commercial-wording: Explicit opt-in governs every aggregate-only publish; free local use retains zero external network calls.
+
+Receipt-format review by counsel and a test verifying zero-network free-tier use remain
+required for [#9](https://github.com/Govenant/audit-mcp/issues/9).
+
+No issue closes from this partial acceptance step. This tool-gap card plans access only;
+it grants no provider access, executes no provider operation and earns no KPI attainment.
+
 ## Tools (v1 interface)
 
 | Tool | What it answers | Tier |
@@ -81,6 +93,19 @@ claim shipped. An audit tool that has never caught its own maker is a brochure.
 Spec-phase contributions that help most: challenge the tool interface in Issues, propose
 schema mappings for your stack, and tell us what your organization would need to run this
 against your agents. The standard itself is CC BY and openly challengeable — so is this.
+
+<details>
+<summary>Q1 revenue handoff wording check</summary>
+
+Run from the repository root. This checks the handoff text only.
+
+```sh
+prefix='Q1 revenue attestation-commercial-wording:'
+git grep -F -q -- "$prefix Paid attestation is a receipt of self-assessment, not an audit opinion or certification." -- README.md &&
+git grep -F -q -- "$prefix Explicit opt-in governs every aggregate-only publish; free local use retains zero external network calls." -- README.md
+```
+
+</details>
 
 ---
 
