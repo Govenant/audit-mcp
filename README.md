@@ -44,6 +44,18 @@ The queries, the server, local reports — free, open source, zero network calls
 environment. The optional paid layer is *attestation*: the witnessed, signed, hosted record of
 your results. We never charge for the questions — only for the witnessed answers.
 
+## Q1 revenue handoff — counsel review draft
+
+Q1 revenue attestation-commercial-wording: Paid attestation is a receipt of self-assessment, not an audit opinion or certification.
+
+Q1 revenue attestation-commercial-wording: Explicit opt-in governs every aggregate-only publish; free local use retains zero external network calls.
+
+Receipt-format review by counsel and a test verifying zero-network free-tier use remain
+required for [#9](https://github.com/Govenant/audit-mcp/issues/9).
+
+No issue closes from this partial acceptance step. This tool-gap card plans access only;
+it grants no provider access, executes no provider operation and earns no KPI attainment.
+
 ## Tools (v1 interface)
 
 | Tool | What it answers | Tier |
