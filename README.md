@@ -82,6 +82,19 @@ Spec-phase contributions that help most: challenge the tool interface in Issues,
 schema mappings for your stack, and tell us what your organization would need to run this
 against your agents. The standard itself is CC BY and openly challengeable — so is this.
 
+<details>
+<summary>Q1 revenue handoff wording check</summary>
+
+Run from the repository root. This checks the handoff text only.
+
+```sh
+prefix='Q1 revenue attestation-commercial-wording:'
+git grep -F -q -- "$prefix Paid attestation is a receipt of self-assessment, not an audit opinion or certification." -- README.md &&
+git grep -F -q -- "$prefix Explicit opt-in governs every aggregate-only publish; free local use retains zero external network calls." -- README.md
+```
+
+</details>
+
 ---
 
 *Stewarded by [iii.partners](https://iii.partners) · Standard: [govenantstandard.org](https://govenantstandard.org) · GOVENANT is an open standard; this tooling is Apache-2.0.*
